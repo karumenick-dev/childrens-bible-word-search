@@ -4,7 +4,7 @@ An interactive web app that presents Bible word search puzzles for kids as a 3D 
 
 ## Features
 
-- **25 puzzles in 4 categories:** Old Testament, Life of Jesus, Acts & Letters, and Spirit & Revelation, with category pills to filter them (or show `All`).
+- **25 puzzles in 2 categories:** Old Testament and New Testament, with category pills to filter them (or show `All`).
 - **3D page turning:** Use the `PREVIOUS` / `NEXT` pills, the left and right arrow keys, or tap the left page (back) or the margins of the right page (forward).
 - **Drag to highlight:** Works with a mouse, trackpad, or finger. Words can run horizontally, vertically, or diagonally, in either direction, on a grid of at least 12 × 12 that grows to fit long words.
 - **Hints:** `😉 HINT` marks one letter of a word you haven't found and names the word.
