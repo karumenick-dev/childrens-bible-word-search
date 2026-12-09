@@ -15,7 +15,7 @@ export class BibleWordSearchApp {
     this.categories = [];
     this.activeCategory = 'All';
     this.currentIndex = 0;
-    this.activeHighlighter = '#EAB308'; // Default: Amber / Warm Gold
+    this.activeHighlighter = '#EAB308'; // Default: Sunshine Yellow
     this.progress = loadSavedProgress();
 
     this.ui = new BookUI({
