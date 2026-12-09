@@ -1277,3 +1277,8 @@ body.dark-paper .grid-wrapper { background: rgba(255, 255, 255, 0.08); border-co
   .puzzle-number:hover { animation: none; }
   .pill, .hint-btn { transition: none; }
 }
+
+/* The tap hint sits on the top bar, so its colour follows the mode, not the page background */
+.tap-hint { color: #57534e; }
+[data-theme="dark"] .tap-hint { color: #cbd5e1; }
+[data-theme="sepia"] .tap-hint { color: #5c4033; }
