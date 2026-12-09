@@ -1282,3 +1282,11 @@ body.dark-paper .grid-wrapper { background: rgba(255, 255, 255, 0.08); border-co
 .tap-hint { color: #57534e; }
 [data-theme="dark"] .tap-hint { color: #cbd5e1; }
 [data-theme="sepia"] .tap-hint { color: #5c4033; }
+
+/* Dark mode: PREVIOUS / NEXT text turns white on hover (deeper amber keeps it readable) */
+[data-theme="dark"] .nav-btn:hover:not(:disabled) {
+  color: #ffffff;
+  background: #d97706;
+  border-color: #b45309;
+  box-shadow: 0 5px 0 #b45309;
+}
