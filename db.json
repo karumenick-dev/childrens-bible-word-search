@@ -6,9 +6,7 @@
   },
   "categories": [
     "Old Testament",
-    "Life of Jesus",
-    "Acts & Letters",
-    "Spirit & Revelation"
+    "New Testament"
   ],
   "puzzles": [
     {
@@ -251,7 +249,7 @@
     },
     {
       "id": 15,
-      "category": "Life of Jesus",
+      "category": "New Testament",
       "title": "JESUS' TITLES",
       "words": [
         "Christ",
@@ -268,7 +266,7 @@
     },
     {
       "id": 16,
-      "category": "Life of Jesus",
+      "category": "New Testament",
       "title": "JESUS' MINISTRY",
       "words": [
         "Bethany",
@@ -285,7 +283,7 @@
     },
     {
       "id": 17,
-      "category": "Life of Jesus",
+      "category": "New Testament",
       "title": "JESUS' FAMILY",
       "words": [
         "Joseph",
@@ -301,7 +299,7 @@
     },
     {
       "id": 18,
-      "category": "Life of Jesus",
+      "category": "New Testament",
       "title": "JESUS' DISCIPLES",
       "words": [
         "Andrew",
@@ -320,7 +318,7 @@
     },
     {
       "id": 19,
-      "category": "Life of Jesus",
+      "category": "New Testament",
       "title": "JESUS' PARABLES",
       "words": [
         "Good Samaritan",
@@ -337,7 +335,7 @@
     },
     {
       "id": 20,
-      "category": "Acts & Letters",
+      "category": "New Testament",
       "title": "PAUL'S JOURNEY",
       "words": [
         "Antioch",
@@ -354,7 +352,7 @@
     },
     {
       "id": 21,
-      "category": "Acts & Letters",
+      "category": "New Testament",
       "title": "BELIEVERS IN ACTS",
       "words": [
         "Ananias",
@@ -371,7 +369,7 @@
     },
     {
       "id": 22,
-      "category": "Acts & Letters",
+      "category": "New Testament",
       "title": "NEW TESTAMENT BOOKS",
       "words": [
         "Acts",
@@ -388,7 +386,7 @@
     },
     {
       "id": 23,
-      "category": "Spirit & Revelation",
+      "category": "New Testament",
       "title": "FRUITS OF THE HOLY SPIRIT",
       "words": [
         "Love",
@@ -404,7 +402,7 @@
     },
     {
       "id": 24,
-      "category": "Spirit & Revelation",
+      "category": "New Testament",
       "title": "GIFTS OF THE HOLY SPIRIT",
       "words": [
         "Discernment",
@@ -420,7 +418,7 @@
     },
     {
       "id": 25,
-      "category": "Spirit & Revelation",
+      "category": "New Testament",
       "title": "THE 7 CHURCHES IN REVELATION",
       "words": [
         "Ephesus",
