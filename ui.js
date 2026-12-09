@@ -114,7 +114,9 @@ export class BookUI {
       this.currentBgSwatchEl.style.backgroundColor = hex;
       this.currentBgLabelEl.textContent = `Background: ${item.dataset.name}`;
 
-      const isDarkBg = hex === '#291c27' || hex === '#1e2736';
+      // Work out light or dark from the colour itself, so new backgrounds just work
+      const [r, g, b] = [1, 3, 5].map((i) => parseInt(hex.slice(i, i + 2), 16));
+      const isDarkBg = (0.299 * r + 0.587 * g + 0.114 * b) / 255 < 0.5;
       document.body.classList.toggle('dark-paper', isDarkBg);
       document.body.classList.toggle('light-paper', !isDarkBg);
       this.closeAllDropdowns();
