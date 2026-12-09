@@ -21,11 +21,11 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Andika:wght@400;700&family=Fredoka:wght@400;500;600;700&family=Pacifico&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css" />
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📖</text></svg>" />
 </head>
-<body class="light-paper" style="--page-bg: #e8e1d5;">
+<body class="light-paper" style="--page-bg: #fff3d0;">
   <div class="app-shell">
     <!-- Compact Top Control Bar -->
     <header class="control-bar" aria-label="Puzzle Controls">
@@ -75,25 +75,29 @@
             aria-haspopup="true"
             aria-expanded="false"
           >
-            <span class="swatch" id="current-bg-swatch" style="background:#e8e1d5;"></span>
-            <span id="current-bg-label">Background: Soft Parchment</span>
+            <span class="swatch" id="current-bg-swatch" style="background:#fff3d0;"></span>
+            <span id="current-bg-label">Background: Sunny Cream</span>
             <span class="chevron">▾</span>
           </button>
           <div class="dropdown-menu" id="bg-menu" role="menu" aria-label="Page Background Options">
-            <button type="button" class="dropdown-item active" data-bg="#e8e1d5" data-name="Soft Parchment" role="menuitem">
-              <span class="item-left"><span class="swatch" style="background:#e8e1d5;"></span>Soft Parchment</span>
+            <button type="button" class="dropdown-item active" data-bg="#fff3d0" data-name="Sunny Cream" role="menuitem">
+              <span class="item-left"><span class="swatch" style="background:#fff3d0;"></span>Sunny Cream</span>
               <span class="check">✓</span>
             </button>
-            <button type="button" class="dropdown-item" data-bg="#291c27" data-name="Evening Grape" role="menuitem">
-              <span class="item-left"><span class="swatch" style="background:#291c27;"></span>Evening Grape</span>
+            <button type="button" class="dropdown-item" data-bg="#2b2559" data-name="Starry Night" role="menuitem">
+              <span class="item-left"><span class="swatch" style="background:#2b2559;"></span>Starry Night</span>
               <span class="check">✓</span>
             </button>
-            <button type="button" class="dropdown-item" data-bg="#dce3db" data-name="Meadow Mist" role="menuitem">
-              <span class="item-left"><span class="swatch" style="background:#dce3db;"></span>Meadow Mist</span>
+            <button type="button" class="dropdown-item" data-bg="#d9f0ff" data-name="Sky Blue" role="menuitem">
+              <span class="item-left"><span class="swatch" style="background:#d9f0ff;"></span>Sky Blue</span>
               <span class="check">✓</span>
             </button>
-            <button type="button" class="dropdown-item" data-bg="#1e2736" data-name="Night Sky" role="menuitem">
-              <span class="item-left"><span class="swatch" style="background:#1e2736;"></span>Night Sky</span>
+            <button type="button" class="dropdown-item" data-bg="#d8f5dc" data-name="Mint Meadow" role="menuitem">
+              <span class="item-left"><span class="swatch" style="background:#d8f5dc;"></span>Mint Meadow</span>
+              <span class="check">✓</span>
+            </button>
+            <button type="button" class="dropdown-item" data-bg="#ffe0ec" data-name="Cotton Candy" role="menuitem">
+              <span class="item-left"><span class="swatch" style="background:#ffe0ec;"></span>Cotton Candy</span>
               <span class="check">✓</span>
             </button>
           </div>
@@ -109,36 +113,36 @@
             aria-expanded="false"
           >
             <span class="swatch" id="current-highlighter-swatch" style="background:#EAB308;"></span>
-            <span id="current-highlighter-label">Highlighter: Amber</span>
+            <span id="current-highlighter-label">Highlighter: Sunshine</span>
             <span class="chevron">▾</span>
           </button>
           <div class="dropdown-menu" id="highlighter-menu" role="menu" aria-label="Highlighter Color Options">
-            <button type="button" class="dropdown-item active" data-color="#EAB308" data-name="Amber" role="menuitem">
-              <span class="item-left"><span class="swatch" style="background:#EAB308;"></span>Amber / Warm Gold</span>
+            <button type="button" class="dropdown-item active" data-color="#EAB308" data-name="Sunshine" role="menuitem">
+              <span class="item-left"><span class="swatch" style="background:#EAB308;"></span>Sunshine Yellow</span>
               <span class="check">✓</span>
             </button>
-            <button type="button" class="dropdown-item" data-color="#14B8A6" data-name="Teal" role="menuitem">
-              <span class="item-left"><span class="swatch" style="background:#14B8A6;"></span>Teal / Aqua</span>
+            <button type="button" class="dropdown-item" data-color="#14B8A6" data-name="Turquoise" role="menuitem">
+              <span class="item-left"><span class="swatch" style="background:#14B8A6;"></span>Turquoise</span>
               <span class="check">✓</span>
             </button>
-            <button type="button" class="dropdown-item" data-color="#0EA5E9" data-name="Sky" role="menuitem">
-              <span class="item-left"><span class="swatch" style="background:#0EA5E9;"></span>Sky / Electric Blue</span>
+            <button type="button" class="dropdown-item" data-color="#0EA5E9" data-name="Sky Blue" role="menuitem">
+              <span class="item-left"><span class="swatch" style="background:#0EA5E9;"></span>Sky Blue</span>
               <span class="check">✓</span>
             </button>
             <button type="button" class="dropdown-item" data-color="#F97316" data-name="Coral" role="menuitem">
-              <span class="item-left"><span class="swatch" style="background:#F97316;"></span>Coral / Warm Orange</span>
+              <span class="item-left"><span class="swatch" style="background:#F97316;"></span>Orange</span>
               <span class="check">✓</span>
             </button>
-            <button type="button" class="dropdown-item" data-color="#EC4899" data-name="Magenta" role="menuitem">
-              <span class="item-left"><span class="swatch" style="background:#EC4899;"></span>Magenta / Hot Pink</span>
+            <button type="button" class="dropdown-item" data-color="#EC4899" data-name="Bubblegum" role="menuitem">
+              <span class="item-left"><span class="swatch" style="background:#EC4899;"></span>Bubblegum Pink</span>
               <span class="check">✓</span>
             </button>
             <button type="button" class="dropdown-item" data-color="#8B5CF6" data-name="Purple" role="menuitem">
-              <span class="item-left"><span class="swatch" style="background:#8B5CF6;"></span>Purple / Lavender</span>
+              <span class="item-left"><span class="swatch" style="background:#8B5CF6;"></span>Purple</span>
               <span class="check">✓</span>
             </button>
-            <button type="button" class="dropdown-item" data-color="#84CC16" data-name="Lime" role="menuitem">
-              <span class="item-left"><span class="swatch" style="background:#84CC16;"></span>Lime / Chartreuse</span>
+            <button type="button" class="dropdown-item" data-color="#84CC16" data-name="Lime Green" role="menuitem">
+              <span class="item-left"><span class="swatch" style="background:#84CC16;"></span>Lime Green</span>
               <span class="check">✓</span>
             </button>
           </div>
@@ -156,7 +160,7 @@
 
       <!-- Row 4: Tap Hint -->
       <div class="control-row tap-hint-row">
-        <span class="tap-hint">💡 Tap page edges or use PREVIOUS / NEXT</span>
+        <span class="tap-hint">👆 Tap the page edges or use PREVIOUS / NEXT</span>
       </div>
     </header>
 
