@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Children's Bible Word Search – Free Online Bible Puzzles for Kids</title>
+  <meta name="description" content="Play 25 free Bible word search puzzles online for kids: Adam and Eve, Noah, David, Jesus' parables and more. Works on phone or desktop." />
+  <link rel="canonical" href="https://childrensbiblewordsearch.com/" />
+
+  <!-- Link preview (WhatsApp, Facebook, LinkedIn, X and others) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Children's Bible Word Search" />
+  <meta property="og:url" content="https://childrensbiblewordsearch.com/" />
+  <meta property="og:title" content="Children's Bible Word Search – Free Online Bible Puzzles for Kids" />
+  <meta property="og:description" content="25 free, ad-free Bible word search puzzles for kids: Noah, David, Jesus and more." />
+  <meta property="og:image" content="https://childrensbiblewordsearch.com/preview.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Children's Bible Word Search: a letter grid with Bible words highlighted" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📖</text></svg>" />
+</head>
+<body class="light-paper" style="--page-bg: #e8e1d5;">
+  <div class="app-shell">
+    <!-- Compact Top Control Bar -->
+    <header class="control-bar" aria-label="Puzzle Controls">
+      <!-- Row 1: Category Pills -->
+      <div class="control-row">
+        <div class="pill-group" id="category-pills" role="tablist" aria-label="Puzzle Categories">
+          <!-- Populated dynamically via ui.js -->
+        </div>
+      </div>
+
+      <!-- Row 2: Mode, Background & Highlighter Dropdown Pills -->
+      <div class="control-row secondary-controls">
+        <!-- Mode Dropdown Pill -->
+        <div class="dropdown-pill-wrap" id="mode-dropdown">
+          <button
+            type="button"
+            class="pill dropdown-trigger"
+            id="mode-trigger"
+            aria-haspopup="true"
+            aria-expanded="false"
+          >
+            <span id="current-mode-label">☀️ Mode: Light</span>
+            <span class="chevron">▾</span>
+          </button>
+          <div class="dropdown-menu" id="mode-menu" role="menu" aria-label="Color Mode Options">
+            <button type="button" class="dropdown-item active" data-mode="light" data-label="☀️ Mode: Light" role="menuitem">
+              <span>☀️ Light</span>
+              <span class="check">✓</span>
+            </button>
+            <button type="button" class="dropdown-item" data-mode="dark" data-label="🌙 Mode: Dark" role="menuitem">
+              <span>🌙 Dark</span>
+              <span class="check">✓</span>
+            </button>
+            <button type="button" class="dropdown-item" data-mode="sepia" data-label="📜 Mode: Sepia" role="menuitem">
+              <span>📜 Sepia</span>
+              <span class="check">✓</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Background Dropdown Pill -->
+        <div class="dropdown-pill-wrap" id="bg-dropdown">
+          <button
+            type="button"
+            class="pill dropdown-trigger"
+            id="bg-trigger"
+            aria-haspopup="true"
+            aria-expanded="false"
+          >
+            <span class="swatch" id="current-bg-swatch" style="background:#e8e1d5;"></span>
+            <span id="current-bg-label">Background: Soft Parchment</span>
+            <span class="chevron">▾</span>
+          </button>
+          <div class="dropdown-menu" id="bg-menu" role="menu" aria-label="Page Background Options">
+            <button type="button" class="dropdown-item active" data-bg="#e8e1d5" data-name="Soft Parchment" role="menuitem">
+              <span class="item-left"><span class="swatch" style="background:#e8e1d5;"></span>Soft Parchment</span>
+              <span class="check">✓</span>
+            </button>
+            <button type="button" class="dropdown-item" data-bg="#291c27" data-name="Evening Grape" role="menuitem">
+              <span class="item-left"><span class="swatch" style="background:#291c27;"></span>Evening Grape</span>
+              <span class="check">✓</span>
+            </button>
+            <button type="button" class="dropdown-item" data-bg="#dce3db" data-name="Meadow Mist" role="menuitem">
+              <span class="item-left"><span class="swatch" style="background:#dce3db;"></span>Meadow Mist</span>
+              <span class="check">✓</span>
+            </button>
+            <button type="button" class="dropdown-item" data-bg="#1e2736" data-name="Night Sky" role="menuitem">
+              <span class="item-left"><span class="swatch" style="background:#1e2736;"></span>Night Sky</span>
+              <span class="check">✓</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Highlighter Dropdown Pill (7 Colors) -->
+        <div class="dropdown-pill-wrap" id="highlighter-dropdown">
+          <button
+            type="button"
+            class="pill dropdown-trigger"
+            id="highlighter-trigger"
+            aria-haspopup="true"
+            aria-expanded="false"
+          >
+            <span class="swatch" id="current-highlighter-swatch" style="background:#EAB308;"></span>
+            <span id="current-highlighter-label">Highlighter: Amber</span>
+            <span class="chevron">▾</span>
+          </button>
+          <div class="dropdown-menu" id="highlighter-menu" role="menu" aria-label="Highlighter Color Options">
+            <button type="button" class="dropdown-item active" data-color="#EAB308" data-name="Amber" role="menuitem">
+              <span class="item-left"><span class="swatch" style="background:#EAB308;"></span>Amber / Warm Gold</span>
+              <span class="check">✓</span>
+            </button>
+            <button type="button" class="dropdown-item" data-color="#14B8A6" data-name="Teal" role="menuitem">
+              <span class="item-left"><span class="swatch" style="background:#14B8A6;"></span>Teal / Aqua</span>
+              <span class="check">✓</span>
+            </button>
+            <button type="button" class="dropdown-item" data-color="#0EA5E9" data-name="Sky" role="menuitem">
+              <span class="item-left"><span class="swatch" style="background:#0EA5E9;"></span>Sky / Electric Blue</span>
+              <span class="check">✓</span>
+            </button>
+            <button type="button" class="dropdown-item" data-color="#F97316" data-name="Coral" role="menuitem">
+              <span class="item-left"><span class="swatch" style="background:#F97316;"></span>Coral / Warm Orange</span>
+              <span class="check">✓</span>
+            </button>
+            <button type="button" class="dropdown-item" data-color="#EC4899" data-name="Magenta" role="menuitem">
+              <span class="item-left"><span class="swatch" style="background:#EC4899;"></span>Magenta / Hot Pink</span>
+              <span class="check">✓</span>
+            </button>
+            <button type="button" class="dropdown-item" data-color="#8B5CF6" data-name="Purple" role="menuitem">
+              <span class="item-left"><span class="swatch" style="background:#8B5CF6;"></span>Purple / Lavender</span>
+              <span class="check">✓</span>
+            </button>
+            <button type="button" class="dropdown-item" data-color="#84CC16" data-name="Lime" role="menuitem">
+              <span class="item-left"><span class="swatch" style="background:#84CC16;"></span>Lime / Chartreuse</span>
+              <span class="check">✓</span>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Row 3: Centered Page Navigation -->
+      <div class="control-row nav-row">
+        <div class="pill-group nav-pills" role="group" aria-label="Page Navigation">
+          <button type="button" class="pill nav-btn" id="prev-btn" aria-label="Previous Page">← PREVIOUS</button>
+          <span class="page-indicator" id="page-indicator">Page 1 of 25</span>
+          <button type="button" class="pill nav-btn" id="next-btn" aria-label="Next Page">NEXT →</button>
+        </div>
+      </div>
+
+      <!-- Row 4: Tap Hint -->
+      <div class="control-row tap-hint-row">
+        <span class="tap-hint">💡 Tap page edges or use PREVIOUS / NEXT</span>
+      </div>
+    </header>
+
+    <!-- 3D Book Viewport -->
+    <main class="stage">
+      <div class="book-scene">
+        <div class="book" id="book">
+          <!-- Left Page (Word Bank, Passport Progress & Instructions) -->
+          <section class="page left-page" id="left-page">
+            <div class="page-inner">
+              <div class="book-header">
+                <span class="edition-tag">CHILDREN'S BIBLE WORD SEARCH</span>
+                <span class="puzzle-number" id="puzzle-number">#1</span>
+              </div>
+              <h2 class="puzzle-title" id="puzzle-title">ADAM &amp; EVE</h2>
+              <p class="puzzle-subtitle" id="puzzle-category-label">Category: Old Testament • Drag across letters to highlight</p>
+
+              <div class="progress-bar-wrap">
+                <div class="progress-label">
+                  <span>Words Discovered</span>
+                  <span id="words-found-count">0 / 10</span>
+                </div>
+                <div class="progress-track">
+                  <div class="progress-fill" id="progress-fill" style="width: 0%;"></div>
+                </div>
+                <p class="reshuffle-status" id="reshuffle-status">
+                  0/10 reshuffles done, you can still reshuffle this puzzle 10 times
+                </p>
+              </div>
+
+              <ul class="word-bank" id="word-bank">
+                <!-- Word items injected here -->
+              </ul>
+
+              <footer class="page-footer">
+                <div class="footer-actions">
+                  <div class="hint-btn-wrap" id="hint-btn-wrap">
+                    <button class="hint-btn" id="hint-btn" type="button">😉 HINT</button>
+                  </div>
+                  <div class="reshuffle-nav" role="group" aria-label="Reshuffle Navigation">
+                    <button class="reshuffle-btn" id="prev-reshuffle-btn" type="button">← PREVIOUS Reshuffle</button>
+                    <button class="reshuffle-btn" id="next-reshuffle-btn" type="button">NEXT Reshuffle →</button>
+                  </div>
+                </div>
+              </footer>
+            </div>
+            <div class="page-spine-shadow left-spine"></div>
+          </section>
+
+          <!-- Right Page (Interactive Word Search Grid) -->
+          <section class="page right-page" id="right-page">
+            <div class="page-inner grid-page-inner">
+              <div class="grid-wrapper" id="grid-wrapper">
+                <svg class="highlight-layer" id="highlight-layer"></svg>
+                <div class="letter-grid" id="letter-grid" role="grid" aria-label="Word Search Puzzle Grid">
+                  <!-- Interactive cells injected here -->
+                </div>
+              </div>
+              <div class="page-number-bottom" id="right-page-num">1</div>
+            </div>
+            <div class="page-spine-shadow right-spine"></div>
+          </section>
+
+          <!-- Animated 3D Flipping Leaf Overlay -->
+          <div class="flip-leaf" id="flip-leaf" aria-hidden="true">
+            <div class="leaf-front" id="leaf-front"></div>
+            <div class="leaf-back" id="leaf-back"></div>
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <!-- Introduction below the book -->
+  <section class="page-intro">
+    <h1>Children's Bible Word Search</h1>
+    <p>Meet Bible characters and learn God's Word through playful puzzles. Children's Bible Word Search has 25 puzzles covering the Old Testament, the life of Jesus, the early church, the Holy Spirit and&nbsp;Revelation.</p>
+    <p>Drag across the letters to find the hidden words in every puzzle, ask for a hint when you're stuck, <br>or reshuffle the grid and play again.</p>
+  </section>
+
+  <!-- Support: corner button that opens a centred card -->
+  <div class="support">
+    <button type="button" class="pill" id="support-open" aria-haspopup="dialog">Support</button>
+  </div>
+  <dialog class="support-dialog" id="support-dialog" aria-labelledby="support-title">
+    <div class="support-card">
+      <button type="button" class="support-close" id="support-close" aria-label="Close">×</button>
+      <p class="support-eyebrow">About this space</p>
+      <h2 id="support-title">Children's Bible Word Search</h2>
+      <p>Free online Bible puzzles, made for curious young minds.</p>
+      <p class="support-flow">If you'd like to show support for the developer, <br>you may choose to do so using the Ko-fi link below.</p>
+
+      <!-- AT LAUNCH: replace the next line with
+           <p>Questions or feedback? <a href="mailto:YOUR-EMAIL">YOUR-EMAIL</a></p> -->
+      <p>Questions or feedback?<br><a href="mailto:info@childrensbiblewordsearch.com">info@childrensbiblewordsearch.com</a></p>
+
+      <hr>
+      <a class="kofi-pill" href="https://ko-fi.com/YOUR-KOFI-NAME" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">☕</span> Support on Ko-fi</a>
+      <p class="support-note">100% ad-free · Voluntary support via Ko-fi</p>
+    </div>
+  </dialog>
+  <script>
+    const supportDialog = document.getElementById('support-dialog');
+    document.getElementById('support-open').addEventListener('click', () => supportDialog.showModal());
+    document.getElementById('support-close').addEventListener('click', () => supportDialog.close());
+    // Clicking the dimmed area outside the card closes it
+    supportDialog.addEventListener('click', (e) => {
+      if (e.target === supportDialog) supportDialog.close();
+    });
+    // Arrow keys should not turn pages behind the open card
+    supportDialog.addEventListener('keydown', (e) => e.stopPropagation());
+  </script>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script type="module" src="main.js"></script>
+</body>
+</html>

@@ -1,0 +1,436 @@
+{
+  "meta": {
+    "title": "Children's Bible Word Search",
+    "subtitle": "Meet Bible characters and learn God’s Word through playful puzzles",
+    "totalPuzzles": 25
+  },
+  "categories": [
+    "Old Testament",
+    "Life of Jesus",
+    "Acts & Letters",
+    "Spirit & Revelation"
+  ],
+  "puzzles": [
+    {
+      "id": 1,
+      "category": "Old Testament",
+      "title": "ADAM & EVE",
+      "words": [
+        "Adam",
+        "Cherubim",
+        "Eden",
+        "Eve",
+        "Fruit",
+        "Garden",
+        "Helper",
+        "Marriage",
+        "Rib",
+        "Serpent"
+      ]
+    },
+    {
+      "id": 2,
+      "category": "Old Testament",
+      "title": "NOAH",
+      "words": [
+        "Ararat",
+        "Ark",
+        "Dove",
+        "Flood",
+        "Ham",
+        "Japheth",
+        "Rainbow",
+        "Raven",
+        "Shem",
+        "Noah"
+      ]
+    },
+    {
+      "id": 3,
+      "category": "Old Testament",
+      "title": "ABRAHAM",
+      "words": [
+        "Abraham",
+        "Bethel",
+        "Hagar",
+        "Haran",
+        "Isaac",
+        "Ishmael",
+        "Moriah",
+        "Sarah",
+        "Shechem",
+        "Terah"
+      ]
+    },
+    {
+      "id": 4,
+      "category": "Old Testament",
+      "title": "JOSEPH",
+      "words": [
+        "Benjamin",
+        "Coat",
+        "Dreams",
+        "Egypt",
+        "Ephraim",
+        "Joseph",
+        "Manasseh",
+        "Potiphar",
+        "Rachel",
+        "Reuben"
+      ]
+    },
+    {
+      "id": 5,
+      "category": "Old Testament",
+      "title": "MOSES",
+      "words": [
+        "Bush",
+        "Egypt",
+        "Eliezer",
+        "Exodus",
+        "Gershom",
+        "Moses",
+        "Pharaoh",
+        "Plagues",
+        "Red Sea",
+        "Zipporah"
+      ]
+    },
+    {
+      "id": 6,
+      "category": "Old Testament",
+      "title": "JOSHUA",
+      "words": [
+        "Amorites",
+        "Canaan",
+        "Gibeon",
+        "Jericho",
+        "Jordan",
+        "Joshua",
+        "Makkedah",
+        "Nun",
+        "Rahab",
+        "Zaretan"
+      ]
+    },
+    {
+      "id": 7,
+      "category": "Old Testament",
+      "title": "RUTH",
+      "words": [
+        "Boaz",
+        "Chilion",
+        "Elimelech",
+        "Mahlon",
+        "Moab",
+        "Naomi",
+        "Obed",
+        "Orpah",
+        "Ruth",
+        "Salmon"
+      ]
+    },
+    {
+      "id": 8,
+      "category": "Old Testament",
+      "title": "SAMUEL",
+      "words": [
+        "Abijah",
+        "Eli",
+        "Eleazar",
+        "Elkanah",
+        "Hannah",
+        "Joel",
+        "Philistines",
+        "Samuel",
+        "Saul",
+        "Shiloh"
+      ]
+    },
+    {
+      "id": 9,
+      "category": "Old Testament",
+      "title": "DAVID",
+      "words": [
+        "Abigail",
+        "David",
+        "Eliab",
+        "Goliath",
+        "Israel",
+        "Jesse",
+        "Ozem",
+        "Saul",
+        "Solomon",
+        "Tamar"
+      ]
+    },
+    {
+      "id": 10,
+      "category": "Old Testament",
+      "title": "SOLOMON",
+      "words": [
+        "Adonijah",
+        "Bathsheba",
+        "David",
+        "Hiram",
+        "Jerusalem",
+        "Moriah",
+        "Proverbs",
+        "Sheba",
+        "Solomon",
+        "Rehoboam"
+      ]
+    },
+    {
+      "id": 11,
+      "category": "Old Testament",
+      "title": "ELIJAH & ELISHA",
+      "words": [
+        "Ahab",
+        "Carmel",
+        "Chariot",
+        "Damascus",
+        "Elijah",
+        "Elisha",
+        "Gehazi",
+        "Hazael",
+        "Jehu",
+        "Obadiah"
+      ]
+    },
+    {
+      "id": 12,
+      "category": "Old Testament",
+      "title": "ESTHER",
+      "words": [
+        "Abihail",
+        "Ahasuerus",
+        "Esther",
+        "Hadassah",
+        "Haman",
+        "Hegai",
+        "Mordecai",
+        "Persia",
+        "Shushan",
+        "Vashti"
+      ]
+    },
+    {
+      "id": 13,
+      "category": "Old Testament",
+      "title": "DANIEL",
+      "words": [
+        "Abednego",
+        "Arioch",
+        "Ashpenaz",
+        "Babylon",
+        "Cyrus",
+        "Daniel",
+        "Gabriel",
+        "Meshach",
+        "Shadrach",
+        "Ulai"
+      ]
+    },
+    {
+      "id": 14,
+      "category": "Old Testament",
+      "title": "JOB",
+      "words": [
+        "Behemoth",
+        "Bildad",
+        "Elihu",
+        "Eliphaz",
+        "Jemima",
+        "Job",
+        "Keziah",
+        "Leviathan",
+        "Orion",
+        "Zophar"
+      ]
+    },
+    {
+      "id": 15,
+      "category": "Life of Jesus",
+      "title": "JESUS' TITLES",
+      "words": [
+        "Christ",
+        "God",
+        "King",
+        "Lamb",
+        "Lion",
+        "Messiah",
+        "Rabbi",
+        "Savior",
+        "Shepherd",
+        "Son"
+      ]
+    },
+    {
+      "id": 16,
+      "category": "Life of Jesus",
+      "title": "JESUS' MINISTRY",
+      "words": [
+        "Bethany",
+        "Bethsaida",
+        "Cana",
+        "Capernaum",
+        "Chorazin",
+        "Gennesaret",
+        "Jericho",
+        "Jerusalem",
+        "Nazareth",
+        "Sychar"
+      ]
+    },
+    {
+      "id": 17,
+      "category": "Life of Jesus",
+      "title": "JESUS' FAMILY",
+      "words": [
+        "Joseph",
+        "Mary",
+        "James",
+        "Joses",
+        "Judas",
+        "Simon",
+        "Zacharias",
+        "Elizabeth",
+        "John"
+      ]
+    },
+    {
+      "id": 18,
+      "category": "Life of Jesus",
+      "title": "JESUS' DISCIPLES",
+      "words": [
+        "Andrew",
+        "Bartholomew",
+        "James - Alphaeus",
+        "James - Zebedee",
+        "John",
+        "Thaddaeus",
+        "Judas",
+        "Matthew",
+        "Peter",
+        "Philip",
+        "Simon",
+        "Thomas"
+      ]
+    },
+    {
+      "id": 19,
+      "category": "Life of Jesus",
+      "title": "JESUS' PARABLES",
+      "words": [
+        "Good Samaritan",
+        "Hidden Treasure",
+        "Lost Coin",
+        "Lost Sheep",
+        "Mustard Seed",
+        "Prodigal Son",
+        "Rich Fool",
+        "Sower",
+        "Talents",
+        "Ten Virgins"
+      ]
+    },
+    {
+      "id": 20,
+      "category": "Acts & Letters",
+      "title": "PAUL'S JOURNEY",
+      "words": [
+        "Antioch",
+        "Berea",
+        "Corinth",
+        "Derbe",
+        "Ephesus",
+        "Iconium",
+        "Lystra",
+        "Philippi",
+        "Thessalonica",
+        "Troas"
+      ]
+    },
+    {
+      "id": 21,
+      "category": "Acts & Letters",
+      "title": "BELIEVERS IN ACTS",
+      "words": [
+        "Ananias",
+        "Barnabas",
+        "Cornelius",
+        "Gamaliel",
+        "James",
+        "John",
+        "Paul",
+        "Peter",
+        "Silas",
+        "Stephen"
+      ]
+    },
+    {
+      "id": 22,
+      "category": "Acts & Letters",
+      "title": "NEW TESTAMENT BOOKS",
+      "words": [
+        "Acts",
+        "Colossians",
+        "Ephesians",
+        "Galatians",
+        "John",
+        "Luke",
+        "Mark",
+        "Matthew",
+        "Philippians",
+        "Romans"
+      ]
+    },
+    {
+      "id": 23,
+      "category": "Spirit & Revelation",
+      "title": "FRUITS OF THE HOLY SPIRIT",
+      "words": [
+        "Love",
+        "Joy",
+        "Peace",
+        "Patience",
+        "Kindness",
+        "Goodness",
+        "Faithfulness",
+        "Gentleness",
+        "Self-control"
+      ]
+    },
+    {
+      "id": 24,
+      "category": "Spirit & Revelation",
+      "title": "GIFTS OF THE HOLY SPIRIT",
+      "words": [
+        "Discernment",
+        "Faith",
+        "Healing",
+        "Interpretation",
+        "Miracles",
+        "Prophecy",
+        "Teaching",
+        "Tongues",
+        "Wisdom"
+      ]
+    },
+    {
+      "id": 25,
+      "category": "Spirit & Revelation",
+      "title": "THE 7 CHURCHES IN REVELATION",
+      "words": [
+        "Ephesus",
+        "Laodicea",
+        "Pergamos",
+        "Philadelphia",
+        "Sardis",
+        "Smyrna",
+        "Thyatira"
+      ]
+    }
+  ]
+}
