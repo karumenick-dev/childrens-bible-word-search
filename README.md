@@ -1,4 +1,4 @@
-# Children's Bible Word Search — Interactive 3D Book Edition
+# Kids' Bible Word Search — Interactive 3D Book Edition
 
 An interactive web app that presents Bible word search puzzles for kids as a 3D book, based on the *Children's Bible Crossword* puzzle book. Built with plain HTML, CSS, and JavaScript (ES modules), with no build step.
 
