@@ -114,6 +114,10 @@ body {
   max-width: 100%;
 }
 
+.nav-row {
+  margin-top: 3px;
+}
+
 .tap-hint {
   margin-top: 0.14rem;
   font-size: 0.69rem;
