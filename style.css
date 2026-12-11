@@ -73,8 +73,14 @@ body.light-paper {
 }
 
 html,
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
 body {
   min-height: 100dvh;
+  overflow-x: hidden;
 }
 
 body {
@@ -834,7 +840,7 @@ body {
   }
 
   .book {
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: minmax(0, 1fr);
     height: auto;
   }
 
@@ -938,7 +944,7 @@ body {
   }
 
   .book {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
     height: auto;
   }
 
@@ -950,8 +956,6 @@ body {
 
   .left-page {
     border-radius: 16px 0 0 16px;
-    border-right: none;
-    border-bottom: 1px solid var(--grid-border);
   }
 
   .right-page {
@@ -962,6 +966,10 @@ body {
     width: min(100%, 340px);
     height: auto;
     margin: 0 auto;
+  }
+
+  .grid-cell {
+    font-size: clamp(0.7rem, 2.6vw, 1rem);
   }
 }
 
