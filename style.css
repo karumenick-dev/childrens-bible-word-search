@@ -834,7 +834,7 @@ body {
   }
 
   .book {
-    grid-template-columns: 1fr;
+    grid-template-columns: 1fr 1fr;
     height: auto;
   }
 
@@ -949,23 +949,19 @@ body {
   }
 
   .left-page {
-    border-radius: 12px 12px 0 0;
+    border-radius: 16px 0 0 16px;
     border-right: none;
     border-bottom: 1px solid var(--grid-border);
   }
 
   .right-page {
-    border-radius: 0 0 12px 12px;
+    border-radius: 0 16px 16px 0;
   }
 
   .grid-wrapper {
-    width: 100%;
+    width: min(100%, 340px);
     height: auto;
-    max-width: 420px;
-  }
-
-  .page-spine-shadow {
-    display: none;
+    margin: 0 auto;
   }
 }
 
