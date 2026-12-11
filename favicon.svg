@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="14" fill="#cfeaff"/>
+  <!-- red cover -->
+  <path d="M6 17 Q19 12 32 17 Q45 12 58 17 V52 Q45 47 32 52 Q19 47 6 52 Z" fill="#e0262d" stroke="#a8141a" stroke-width="2" stroke-linejoin="round"/>
+  <!-- cream pages -->
+  <path d="M9 15 Q20 10 31 15 V48 Q20 43 9 48 Z" fill="#fff3d0"/>
+  <path d="M33 15 Q44 10 55 15 V48 Q44 43 33 48 Z" fill="#fff3d0"/>
+  <path d="M32 15 V49" stroke="#d9b97a" stroke-width="2" stroke-linecap="round"/>
+  <!-- letter dots on left page -->
+  <g fill="#57534e">
+    <circle cx="15" cy="22" r="2"/><circle cx="22" cy="21" r="2"/>
+    <circle cx="15" cy="30" r="2"/><circle cx="22" cy="29" r="2"/>
+    <circle cx="15" cy="38" r="2"/><circle cx="22" cy="37" r="2"/>
+  </g>
+  <!-- yellow highlighter stroke on right page -->
+  <line x1="38" y1="38" x2="50" y2="21" stroke="#EAB308" stroke-width="7" stroke-linecap="round"/>
+  <!-- sparkle -->
+  <path d="M51 4 L53 9 L58 11 L53 13 L51 18 L49 13 L44 11 L49 9 Z" fill="#f59e0b" stroke="#fff" stroke-width="1.2" stroke-linejoin="round"/>
+</svg>
