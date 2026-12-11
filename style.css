@@ -1173,7 +1173,7 @@ body.dark-paper .grid-wrapper { background: rgba(255, 255, 255, 0.08); border-co
   .book {
     grid-template-columns: minmax(0, 1fr);
     grid-template-rows: auto auto;
-    gap: 0.65rem;
+    gap: 0;
     height: auto;
     border-radius: 20px;
   }
@@ -1189,20 +1189,30 @@ body.dark-paper .grid-wrapper { background: rgba(255, 255, 255, 0.08); border-co
     overflow: visible;
   }
 
-  .left-page,
+  /* Unified single-block card with rounded top & bottom ends and a single horizontal divider */
+  .left-page {
+    border-radius: 16px 16px 0 0;
+    border-right: none;
+    border-bottom: 1px solid var(--grid-border);
+  }
+
   .right-page {
-    border-radius: 16px;
+    border-radius: 0 0 16px 16px;
     border-right: none;
     border-bottom: none;
   }
 
-  .leaf-front,
+  .leaf-front {
+    border-radius: 16px 16px 0 0;
+  }
+
   .leaf-back {
-    border-radius: 16px;
+    border-radius: 0 0 16px 16px;
   }
 
   .page-footer {
     justify-content: center;
+    border-top: 1px solid var(--grid-border);
   }
 
   .footer-actions {
