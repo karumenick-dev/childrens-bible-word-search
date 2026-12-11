@@ -72,7 +72,6 @@ body.light-paper {
   padding: 0;
 }
 
-html,
 html {
   -webkit-text-size-adjust: 100%;
   text-size-adjust: 100%;
@@ -81,9 +80,6 @@ html {
 body {
   min-height: 100dvh;
   overflow-x: hidden;
-}
-
-body {
   font-family: 'Fredoka', 'Andika', system-ui, sans-serif;
   background-color: var(--app-bg);
   color: var(--pill-text);
@@ -841,7 +837,15 @@ body {
 
   .book {
     grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: auto auto;
+    gap: 0.75rem;
     height: auto;
+    border-radius: 20px;
+  }
+
+  .book::before {
+    inset: -10px -12px;
+    border-radius: 26px;
   }
 
   .page,
@@ -850,14 +854,16 @@ body {
     overflow: visible;
   }
 
-  .left-page {
-    border-radius: 12px 12px 0 0;
+  .left-page,
+  .right-page {
+    border-radius: 16px;
     border-right: none;
-    border-bottom: 1px solid var(--grid-border);
+    border-bottom: none;
   }
 
-  .right-page {
-    border-radius: 0 0 12px 12px;
+  .leaf-front,
+  .leaf-back {
+    border-radius: 16px;
   }
 
   .grid-wrapper {
@@ -1299,3 +1305,4 @@ body.dark-paper .grid-wrapper { background: rgba(255, 255, 255, 0.08); border-co
   border-color: #b45309;
   box-shadow: 0 5px 0 #b45309;
 }
+```[cite: 3]
