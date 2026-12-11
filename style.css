@@ -967,7 +967,7 @@ body {
 
 /* Introduction below the book: the page scrolls to reveal it */
 .page-intro {
-  max-width: 720px;
+  max-width: 800px;
   margin: 1.5rem auto 0;
   padding: 1.5rem 1rem 2.5rem;
   text-align: center;
