@@ -1,7 +1,7 @@
 {
   "name": "childrens-bible-word-search",
   "version": "1.0.0",
-  "description": "Children's Bible Word Search: an interactive 3D book web app of Bible word search puzzles for kids",
+  "description": "Kids' Bible Word Search: an interactive 3D book web app of Bible word search puzzles for kids",
   "private": true,
   "license": "UNLICENSED",
   "scripts": {
