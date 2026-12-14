@@ -3,7 +3,7 @@ import { buildPuzzleGrid } from './gridGenerator.js';
 const STORAGE_KEY = 'childrens_bible_word_search_progress_v1';
 
 export function buildSinglePuzzle(puzzle, seed = null) {
-  const generated = buildPuzzleGrid(puzzle.id, puzzle.words, 12, seed);
+  const generated = buildPuzzleGrid(puzzle.id, puzzle.words, 12, seed, puzzle.forwardOnly ?? []);
   return {
     ...puzzle,
     size: generated.size,
