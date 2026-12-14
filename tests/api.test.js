@@ -126,3 +126,18 @@ test('fetchPuzzles builds active seed grids from savedState and throws on HTTP e
     globalThis.fetch = originalFetch;
   }
 });
+test('Jesus\' Titles (puzzle 15) always hides GOD forwards, never as DOG, across reshuffles', async () => {
+  const { readFile } = await import('node:fs/promises');
+  const db = JSON.parse(await readFile(new URL('../db.json', import.meta.url), 'utf8'));
+  const puzzle = db.puzzles.find((p) => p.id === 15);
+  assert.deepEqual(puzzle.forwardOnly, ['God']);
+
+  const allowed = new Set(['0,1', '1,0', '1,1']);
+  for (let seed = 1; seed <= 300; seed++) {
+    const built = buildSinglePuzzle(puzzle, seed);
+    const god = built.placements.find((p) => p.clean === 'GOD');
+    const dr = god.coords[1].r - god.coords[0].r;
+    const dc = god.coords[1].c - god.coords[0].c;
+    assert.ok(allowed.has(`${dr},${dc}`), `seed ${seed}: GOD runs ${dr},${dc}`);
+  }
+});
