@@ -40,6 +40,11 @@ export class BibleWordSearchApp {
       this.categories = ['All', ...data.categories];
       this.filteredPuzzles = [...this.allPuzzles];
 
+      // Puzzle pages link here as /?puzzle=3
+      const wanted = Number(new URLSearchParams(globalThis.location?.search).get('puzzle'));
+      const wantedIndex = this.filteredPuzzles.findIndex((p) => p.id === wanted);
+      if (wantedIndex >= 0) this.currentIndex = wantedIndex;
+
       this.ui.renderCategoryPills(this.categories, this.activeCategory);
       this.renderCurrentSpread();
       this.bindKeyboardNavigation();
