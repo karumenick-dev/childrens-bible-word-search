@@ -1343,3 +1343,4 @@ body.dark-paper .grid-wrapper { background: rgba(255, 255, 255, 0.08); border-co
     font-size: clamp(0.7rem, 2.6vw, 1rem);
   }
 }
+.page-intro a { color: inherit; font-weight: 700; }
